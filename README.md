@@ -1,5 +1,7 @@
 # Entropy and singularity of spectral and pivotal sets in planar percolation
 
+Zenodo: [doi:10.5281/zenodo.23329529](https://doi.org/10.5281/zenodo.23329529) (all versions).
+
 Yitzchak Shmalo, Einstein Institute of Mathematics, The Hebrew University of Jerusalem
 
 The spectral sample and the pivotal set of a percolation crossing have the same one- and two-point inclusion probabilities under the uniform product measure. For crossings of rectangles in critical bond percolation on the square lattice, and in site percolation on the triangular lattice with critical or inhomogeneous near-critical parameters, the Shannon entropies of both sets are comparable to the total influence, which is of order R²α₄(R). This answers Question 1 in Section 11 of C. Garban, G. Pete and O. Schramm, *The Fourier spectrum of critical percolation* (Acta Math. 205 (2010), 19–104), and proves both bounds of Conjecture 8 in G. Kalai, *Three puzzles on mathematics, computation, and games* (Proc. ICM 2018) for these crossings. The spectral bound is the percolation case of the Fourier entropy–influence conjecture of Friedgut and Kalai. The proof encodes a random set by the dyadic cells it occupies and bounds the expected number of occupied cells at each scale by arm estimates.
