@@ -10,7 +10,7 @@ For square crossings in critical site percolation on the triangular lattice, the
 
 ## Files
 
-- `paper/main.pdf`: the paper
+- [`paper/main.pdf`](paper/main.pdf) ([Zenodo version](https://doi.org/10.5281/zenodo.24142525)): the paper
 - `paper/main.tex`: LaTeX source
 - `lean/SixCycle.lean`: a Lean 4 and Mathlib proof of Lemma 7.2 and Proposition 7.3, the six-cycle coercivity inequality with its optimal constant (8 − √53)/16. To check it, run `lake exe cache get` and then `lake build` in `lean/` (Lean v4.33.1, Mathlib v4.33.1; the exact Mathlib revision is pinned in `lean/lake-manifest.json`). `lean/SixCycle.out` is the output of `lake env lean SixCycle.lean`: there is no `sorry`, and every theorem depends on `propext`, `Classical.choice` and `Quot.sound` at most.
 - `computations/sixcycle.py`: recomputes the matrices and eigenvalues of Section 7.2 and writes an exact LDLᵀ certificate for the odd block to `sixcycle.json` (needs NumPy)
